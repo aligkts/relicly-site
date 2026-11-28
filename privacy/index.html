@@ -34,7 +34,7 @@ footer{color:var(--dim);font-size:14px;padding-top:32px;padding-bottom:40px;bord
 <p>This policy covers the Relicly app for iPhone and this website (“Relicly”, “we”, “us”). Relicly is run by Ali Göktaş, who is the controller of the data described here.</p>
 <h2>What we process</h2>
 <ul>
-<li><strong>A random account.</strong> The first time you scan an item or open the plans, the app creates an anonymous account with a random identifier, so it can count your free appraisals and purchases. It has no name or email. The app keeps its sign-in in your iPhone’s keychain, which can stay there after you delete the app.</li>
+<li><strong>A random account.</strong> The first time you scan an item or open the plans, the app creates an anonymous account with a random identifier, so it can count your free appraisals and purchases. It has no name or email. If you choose to sign in with Apple, the account also gets your Apple user identifier and the email address Apple gives us (you can hide your real one), so your purchases follow you to a new iPhone. We don’t ask for your name. The app keeps its sign-in in your iPhone’s keychain, which can stay there after you delete the app.</li>
 <li><strong>Photos you choose to send.</strong> When you identify an item, the app sends the photos you picked (made smaller on your phone) and your app language. If you ask for a value, it sends the identification result (for example the name, maker and marks it read).</li>
 <li><strong>Credits and purchases.</strong> How many free appraisals you have used, your pack balance, until when you have Pro, and a record of credits added and spent with the App Store transaction identifier. Apple handles payment; we never see your card.</li>
 <li><strong>Usage counts.</strong> How many requests you made in a day, to apply daily limits.</li>
@@ -48,7 +48,7 @@ footer{color:var(--dim);font-size:14px;padding-top:32px;padding-bottom:40px;bord
 <li><strong>Supabase</strong> stores the account and credits (servers in the United States) and runs our server functions.</li>
 <li><strong>Anthropic</strong> provides the AI model and its web search. It receives the photos and the identification result, not your account identifier. Its commercial terms do not allow it to train its models on this data. It normally deletes what it receives within 30 days; if its safety systems flag a request, it can keep it for up to 2 years and the related safety scores for up to 7 years.</li>
 <li><strong>RevenueCat</strong> handles purchases. It receives your Relicly account identifier, your App Store purchase history, and device and technical data such as your IP address, country and language.</li>
-<li><strong>Apple</strong> handles payments through the App Store.</li>
+<li><strong>Apple</strong> handles payments through the App Store, and signing in if you use it.</li>
 <li><strong>GitHub</strong> hosts this website. It can log technical data such as your IP address when you visit. The app sends it nothing unless you open one of these pages.</li>
 </ul>
 <p>These providers process data in the United States and other countries. The data processing terms of Supabase, Anthropic and RevenueCat include the EU standard contractual clauses for international transfers.</p>
@@ -57,9 +57,9 @@ footer{color:var(--dim);font-size:14px;padding-top:32px;padding-bottom:40px;bord
 <h2>How long we keep data</h2>
 <p>We keep the account and credit records until you delete the account. Deleted data can stay in backups for a short time before it is overwritten. So that a purchase is never credited twice, we keep a list of credited store transaction identifiers; it holds no account identifier.</p>
 <h2>Deleting your account</h2>
-<p>In the app, open Menu and tap “Delete account”. This deletes the account, its credits and usage counts from our servers; unused appraisals are lost. Finds saved on your iPhone stay until you delete them. Purchase records kept by RevenueCat and Apple stay with them. Deleting the account does not cancel a subscription: do that in your App Store settings.</p>
+<p>In the app, open Menu and tap “Delete account”. This deletes the account (with the Apple identifier and email, if you signed in), its credits and usage counts from our servers; unused appraisals are lost. Finds saved on your iPhone stay until you delete them. Purchase records kept by RevenueCat and Apple stay with them. Deleting the account does not cancel a subscription: do that in your App Store settings.</p>
 <h2>Your rights</h2>
-<p>You can ask for a copy, correction or deletion of your data by writing to <a href="mailto:alicious.apps@gmail.com">alicious.apps@gmail.com</a>. Because accounts are anonymous, we may not be able to tell which one is yours; deleting in the app always works. Depending on where you live (for example the EU, the UK or Türkiye) you have further rights, including to object and to complain to your data protection authority. We do not sell personal information or share it for advertising.</p>
+<p>You can ask for a copy, correction or deletion of your data by writing to <a href="mailto:alicious.apps@gmail.com">alicious.apps@gmail.com</a>. If you never signed in, your account is anonymous and we may not be able to tell which one is yours; deleting in the app always works. Depending on where you live (for example the EU, the UK or Türkiye) you have further rights, including to object and to complain to your data protection authority. We do not sell personal information or share it for advertising.</p>
 <h2>Children</h2>
 <p>Relicly is not directed at children under 13 and we do not knowingly collect their data.</p>
 <h2>Changes and contact</h2>
